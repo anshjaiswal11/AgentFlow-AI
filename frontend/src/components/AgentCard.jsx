@@ -1,4 +1,4 @@
-import { Button } from "./Button"
+import Button from "./Button"
 export default function AgentCard({ agent, onRun }) {
   return (
     <div className="bg-white p-5 rounded-xl border border-gray-200 shadow-sm">

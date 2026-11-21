@@ -8,7 +8,7 @@ async def chat_completion(messages, model=None, temperature=0.7, stream=False):
         "X-Title": "Agentic AI Platform",
     }
     payload = {
-        "model": model or "openrouter/auto",
+        "model": model or settings.OPENROUTER_MODEL,
         "messages": messages,
         "temperature": temperature,
         "stream": stream,

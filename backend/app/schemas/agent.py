@@ -1,11 +1,12 @@
 from pydantic import BaseModel
 from typing import Optional
 from datetime import datetime
+from app.core.config import settings
 class AgentBase(BaseModel):
     name: str
     description: Optional[str] = None
     system_prompt: Optional[str] = None
-    model: Optional[str] = "openrouter/auto"
+    model: Optional[str] = settings.OPENROUTER_MODEL
     temperature: Optional[float] = 0.7
     is_active: Optional[bool] = True
 class AgentCreate(AgentBase):

@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom"
-import { LayoutDashboard, Bot, Activity, ShieldCheck, BarChart3, Settings } from "lucide-react"
+import { LayoutDashboard, Bot, Activity, ShieldCheck, BarChart3, Settings, MessagesSquare, Network } from "lucide-react"
 export default function Navbar() {
   const links = [
     { path: "/", label: "Dashboard", icon: LayoutDashboard },
+    { path: "/chat", label: "Agent Chat & Follow-up", icon: MessagesSquare },
+    { path: "/multi-agent", label: "Multi-Agent Teams", icon: Network },
     { path: "/agents", label: "Agents", icon: Bot },
     { path: "/executions", label: "Executions", icon: Activity },
     { path: "/approvals", label: "Approvals", icon: ShieldCheck },
