@@ -1,5 +1,14 @@
-# AgentFlow AI — Production-Grade AI Agent Platform
+# AgentFlow AI — LLM Agent Platform
 
+> **For recruiters:** A full-stack platform to create, run, and govern AI agents — not just a chatbot wrapper. It shows agent orchestration, human approval, real-time streaming, evaluation, and production-style backend design in one codebase.
+
+**Problem:** Single-prompt LLM apps break down on multi-step tasks: no tool control, no human checkpoint, no way to measure quality.
+**What I built:** ReAct reasoning engine with tool use, multi-agent pipelines, human-approval gates, checkpoint recovery, Redis idempotency locks, SSE live monitoring, document RAG, and an 8-case evaluation benchmark.
+**Stack:** Python · FastAPI · React · TypeScript · PostgreSQL/pgvector · Redis · Celery · Docker
+**Run it:** `docker-compose up --build` (full stack), or follow *Getting Started* below for local backend + frontend.
+**Author:** Ansh Jaiswal — Software Developer Intern @ AetherNova, B.Tech CSE 2027, LPU · [LinkedIn](https://www.linkedin.com/in/anshjais)
+
+---
 [![Python](https://img.shields.io/badge/Python-3.12+-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-18.3+-61DAFB.svg?logo=react&logoColor=black)](https://react.dev/)
